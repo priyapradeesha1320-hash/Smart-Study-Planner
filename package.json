@@ -1,0 +1,10 @@
+{
+  "name": "smart-study-planner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "install-all": "cd server && npm install && cd ../client && npm install"
+  }
+}
